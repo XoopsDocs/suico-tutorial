@@ -1,0 +1,13 @@
+# yaml-language-server: $schema=https://api.gitbook.com/gitbook-docs.yaml
+$schema: https://api.gitbook.com/gitbook-docs.yaml
+version: 1
+site:
+  title: XOOPS Suico Tutorial
+  structure:
+    - type: space
+      key: space-suico-tutorial
+      title: XOOPS Suico Tutorial
+      path: suico-tutorial
+      default: true
+      content:
+        directory: ./
